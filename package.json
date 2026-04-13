@@ -1,0 +1,13 @@
+{
+  "name": "kilroy",
+  "version": "0.1.0",
+  "description": "Kilroy plugin for OpenCode.ai — tribal knowledge for coding agents.",
+  "type": "module",
+  "main": "kilroy.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kilroy-sh/kilroy-opencode.git"
+  },
+  "homepage": "https://kilroy.sh"
+}
